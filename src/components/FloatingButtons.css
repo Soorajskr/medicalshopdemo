@@ -1,0 +1,8 @@
+.floats{position:fixed;bottom:28px;right:28px;z-index:100;display:flex;flex-direction:column;gap:10px;align-items:flex-end;}
+.fb-call{display:flex;align-items:center;gap:8px;background:linear-gradient(135deg,var(--green),var(--teal));color:var(--dark);padding:12px 20px;border-radius:8px;font-size:12px;font-weight:800;text-decoration:none;box-shadow:var(--green-glow);transition:all 0.3s;letter-spacing:0.3px;}
+.fb-call:hover{transform:translateY(-2px);}
+.fb-wa{display:flex;align-items:center;gap:8px;background:linear-gradient(135deg,#25D366,#128C7E);color:#fff;padding:12px 20px;border-radius:8px;font-size:12px;font-weight:800;text-decoration:none;box-shadow:0 6px 20px rgba(37,211,102,0.3);transition:all 0.3s;letter-spacing:0.3px;}
+.fb-wa:hover{transform:translateY(-2px);}
+.btt{position:fixed;bottom:28px;left:28px;z-index:99;width:44px;height:44px;border-radius:8px;background:var(--glass2);border:1px solid var(--green-border);cursor:pointer;font-size:16px;color:var(--green2);transition:all 0.3s;}
+.btt:hover{background:var(--green-dim);border-color:var(--green);}
+@media(max-width:768px){.fb-call{display:none;}}
